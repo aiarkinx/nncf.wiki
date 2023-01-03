@@ -14,4 +14,4 @@ New for NNCF? Starts from here:
 
 ## Developer docs
 * [Style Guide for Python Code](https://github.com/openvinotoolkit/nncf/blob/develop/docs/styleguide/PyGuide.md)
-* [How to trigger pre-commit jobs]()
+* [How to trigger pre-commit jobs](https://github.com/openvinotoolkit/nncf/wiki/How-to-trigger-pre-commit-jobs)
